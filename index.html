@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdalla mohammed | Frontend Developer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<head>
+  <nav class="navbar">
+    <h2>Abdalla Mohammed</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#CV">CV</a></li>
+      <li><a href="#Loan calculator">Calculator</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</head>
+<section class="hero">
+  <img src="assets/images/A.jpeg" alt="Profile">
+  <h1>Abdalla mohammed</h1>
+  <p>Frontend Developer | Computer Science Student</p>
+  <a href="#projects" class="btn">View My Work</a>
+  <div class="image-container">
+  </div>
+</section>
+<section id="about">
+  <h2>About Me:-</h2>
+  <p>I am a Year II Computer Science student passionate about frontend development and building responsive websites.</p>
+</section>
+<section id="skills">
+  <h2>Technical Skills:-</h2>
+  <div class="skills-container">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">c language</div>
+        <div class="card">Data Structures</div>
+  </div>
+</section>
+<section id="projects">
+  <h2>Projects 1:-</h2>
+  <div class="project">
+    <h3>Clothing store website:</h3>
+    <p>-Difficulty in easily and conveniently obtaining the desired clothes without having to visit physical stores.</p>
+    <p>-It was built using HTML and CSS.</p>
+    <img src="assets/images/B.png" width="500" height="300" alt="Profile">
+  </div>
+  <h2>Projects 2:-</h2>
+  <div class="project">
+    <h3>Network Topology Design:</h3>
+    <p>-Difficulty in managing connectivity between devices in a local network and ensuring proper and secure communication.</p>
+    <p>-Network Diagram created using Cisco Packet Tracer.</p>
+    <img src="assets/images/c.png" width="500" height="300" alt="Profile">
+  </div>
+  <h2>Projects 3:-</h2>
+  <div class="project">
+    <h3>Loan Repayment Calculator:</h3>
+    <P>-Difficulty in manually calculating monthly loan payments and accurately estimating interest.</P>
+    <p>-It was built using javaScript.</p>
+    <img src="assets/images/D.png" width="500" height="300" alt="Profile"><br><br>
+  </div>
+</section>
+<section id="Loan calculator"> <!--AI-->
+  <h2>Calculator:-</h2>
+  <input type="number" id="amount" placeholder="Amount"><br>
+  <input type="number" id="interest" placeholder="Interest Rate"><br>
+  <input type="number" id="months" placeholder="Months"><br>
+  <button onclick="calculateLoan()">Calculate</button>
+  <p id="result"></p><br>
+</section>
+<section id="cv"><!---AI-->
+    <h2>CV:-</h2>
+    <div>
+        <h3>My Name:</h3>
+        <p>Abdalla Mohammed</p>
+        <h4>Email:</h3><p>aanss12928@gmail.com</p>
+        <h3>Phone:</h3>
+        <p>0795580939</p>
+        <h3>Education:</h3>
+        <p>Computer Science – Year II</p>
+        <h3>Skills:</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>C program</li>
+            <li>Data Structures</li>
+        </ul>
+        <h3>ABOUT MY:</h3>
+        <p>I am a passionate Computer Science student in my second year at Anis Rohengeri University.</p>
+        <p>I am skilled in working with HTML, CSS, C programming, and Data Structures.</p> 
+        <p>I am currently seeking opportunities to grow as a Front-End Developer and contribute to innovative digital solutions.</p>
+        <h3>Projects:</h3>
+        <p>1-Clothing store website</p>
+        <p>2-Network Topology Design</p>
+        <p>3-Loan Repayment Calculator</p>
+        <h3>Ai:</h3>
+        <p>I have used AI in CV and loan calculator, JavaScript, and part of CSS.</p>
+        <a href="assets/cv/Abdalla_CV.pdf" download class="btn">
+        Download CV
+    </a>
+    </div>
+</section>
+<section id="contact">
+  <h2>Contact Me:-</h2>
+  <p>Email:aanss12928@gmail.com</p>   
+  <p>phone:0795580939</p>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name"><br>
+    <input type="email" id="email" placeholder="Your Email"><br>
+    <textarea placeholder="Message"></textarea><br>
+    <button type="submit">Send</button>
+  </form>
+</section>
+<footer>
+  <p>© <span id="year"></span> Abdalla mohammed</p>
+</footer>
+<script src="js/main.js"></script><!---AI-->
+</body>
+</html>
